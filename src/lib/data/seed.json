@@ -1,0 +1,1551 @@
+{
+  "macroTerritories": [
+    {
+      "id": "1",
+      "fullId": "mt-1",
+      "name": "Intense Energy",
+      "desc": "Energia para acelerar, ultrapassar ter impacto.",
+      "segment": "macro",
+      "segmentGroup": "macro"
+    },
+    {
+      "id": "2",
+      "fullId": "mt-2",
+      "name": "Focused Energy",
+      "desc": "Energia para o foco, clareza e performance mental.",
+      "segment": "macro",
+      "segmentGroup": "macro"
+    },
+    {
+      "id": "3",
+      "fullId": "mt-3",
+      "name": "Balanced Energy",
+      "desc": "Energia que sustenta, regula e cuida.",
+      "segment": "macro",
+      "segmentGroup": "macro"
+    },
+    {
+      "id": "4",
+      "fullId": "mt-4",
+      "name": "Experiential Energy",
+      "desc": "Energia que conecta, inspira e transforma o momento.",
+      "segment": "macro",
+      "segmentGroup": "macro"
+    }
+  ],
+  "territories": [
+    {
+      "id": "1",
+      "fullId": "tr-1",
+      "macroId": "1",
+      "name": "Peak Power",
+      "desc": "Pico explosivo de energia para ativar desempenho máximo e velocidade extrema.",
+      "activates": "Força e domínio",
+      "trends": [
+        "Extreme performance",
+        "Energy peak moments",
+        "Maximum acceleration"
+      ],
+      "claims": [
+        "Peak energy boost",
+        "Maximum power",
+        "Extreme performance"
+      ],
+      "moodboard": [],
+      "segment": "territory",
+      "segmentGroup": "territories"
+    },
+    {
+      "id": "2",
+      "fullId": "tr-2",
+      "macroId": "1",
+      "name": "Hyper Stimulation",
+      "desc": "Estímulo extremo que leva o corpo e a mente além dos limites convencionais.",
+      "activates": "Transgressão e superação",
+      "trends": [
+        "Ultra-stimulation",
+        "Boundary pushing",
+        "Extreme endurance"
+      ],
+      "claims": [
+        "Hyper stimulation",
+        "Beyond limits",
+        "Extreme focus"
+      ],
+      "moodboard": [],
+      "segment": "territory",
+      "segmentGroup": "territories"
+    },
+    {
+      "id": "3",
+      "fullId": "tr-3",
+      "macroId": "2",
+      "name": "Smart Energy",
+      "desc": "Energia inteligente que aguça o foco mental e potencializa a clareza cognitiva.",
+      "activates": "Clareza e precisão",
+      "trends": [
+        "Cognitive enhancement",
+        "Mental clarity",
+        "Smart supplementation"
+      ],
+      "claims": [
+        "Smart focus",
+        "Mental clarity",
+        "Cognitive boost"
+      ],
+      "moodboard": [],
+      "segment": "territory",
+      "segmentGroup": "territories"
+    },
+    {
+      "id": "4",
+      "fullId": "tr-4",
+      "macroId": "2",
+      "name": "Hyper Focus",
+      "desc": "Foco absoluto e implacável que elimina distrações e ativa performance mental extrema.",
+      "activates": "Precisão e domínio",
+      "trends": [
+        "Deep focus",
+        "Distraction elimination",
+        "Peak performance"
+      ],
+      "claims": [
+        "Hyper focus",
+        "Zero distractions",
+        "Peak concentration"
+      ],
+      "moodboard": [],
+      "segment": "territory",
+      "segmentGroup": "territories"
+    },
+    {
+      "id": "5",
+      "fullId": "tr-5",
+      "macroId": "3",
+      "name": "Clean Energy",
+      "desc": "Energia pura e natural, sem sintéticos, de fontes autênticas e saudáveis.",
+      "activates": "Confiança e pureza",
+      "trends": [
+        "Natural sources",
+        "Clean sourcing",
+        "Organic energy"
+      ],
+      "claims": [
+        "100% natural",
+        "Clean energy",
+        "Organic sourced"
+      ],
+      "moodboard": [],
+      "segment": "territory",
+      "segmentGroup": "territories"
+    },
+    {
+      "id": "6",
+      "fullId": "tr-6",
+      "macroId": "3",
+      "name": "Microdose Energy",
+      "desc": "Doses calibradas para efeitos controlados e sensações sutis mas poderosas.",
+      "activates": "Equilíbrio e precisão",
+      "trends": [
+        "Microdosing",
+        "Controlled effects",
+        "Subtle potency"
+      ],
+      "claims": [
+        "Microdosed",
+        "Controlled energy",
+        "Precise effect"
+      ],
+      "moodboard": [],
+      "segment": "territory",
+      "segmentGroup": "territories"
+    },
+    {
+      "id": "7",
+      "fullId": "tr-7",
+      "macroId": "3",
+      "name": "Adaptive Energy",
+      "desc": "Energia que se adapta às necessidades do corpo e da mente em cada momento.",
+      "activates": "Flexibilidade e inteligência",
+      "trends": [
+        "Adaptogenic science",
+        "Body-responsive",
+        "Smart adaptation"
+      ],
+      "claims": [
+        "Adaptive formula",
+        "Body responsive",
+        "Smart energy"
+      ],
+      "moodboard": [],
+      "segment": "territory",
+      "segmentGroup": "territories"
+    },
+    {
+      "id": "8",
+      "fullId": "tr-8",
+      "macroId": "3",
+      "name": "Biohacked Energy",
+      "desc": "Energia otimizada através de ciência avançada e biohacking de performance.",
+      "activates": "Inovação e evolução",
+      "trends": [
+        "Biohacking",
+        "Advanced science",
+        "Performance optimization"
+      ],
+      "claims": [
+        "Biohacked formula",
+        "Science optimized",
+        "Next generation"
+      ],
+      "moodboard": [],
+      "segment": "territory",
+      "segmentGroup": "territories"
+    },
+    {
+      "id": "9",
+      "fullId": "tr-9",
+      "macroId": "4",
+      "name": "Indulgent Energy",
+      "desc": "Energia que é um prazer, uma indulgência, um momento de sofisticação e vício.",
+      "activates": "Prazer e sofisticação",
+      "trends": [
+        "Luxe moments",
+        "Premium indulgence",
+        "Pleasure energy"
+      ],
+      "claims": [
+        "Indulgent experience",
+        "Premium taste",
+        "Luxury moment"
+      ],
+      "moodboard": [],
+      "segment": "territory",
+      "segmentGroup": "territories"
+    },
+    {
+      "id": "10",
+      "fullId": "tr-10",
+      "macroId": "4",
+      "name": "Social Energy",
+      "desc": "Energia que conecta pessoas, ativa momentos sociais e transforma encontros.",
+      "activates": "Conexão e comunidade",
+      "trends": [
+        "Social moments",
+        "Connection rituals",
+        "Shared experiences"
+      ],
+      "claims": [
+        "Social moment",
+        "Connection energy",
+        "Shared ritual"
+      ],
+      "moodboard": [],
+      "segment": "territory",
+      "segmentGroup": "territories"
+    },
+    {
+      "id": "11",
+      "fullId": "tr-11",
+      "macroId": "4",
+      "name": "Convenience Energy",
+      "desc": "Energia rápida e fácil, sem complicações, sempre disponível no seu ritmo.",
+      "activates": "Praticidade e liberdade",
+      "trends": [
+        "Quick energy",
+        "On-demand",
+        "Easy access"
+      ],
+      "claims": [
+        "Quick energy",
+        "Easy access",
+        "Instant refresh"
+      ],
+      "moodboard": [],
+      "segment": "territory",
+      "segmentGroup": "territories"
+    },
+    {
+      "id": "12",
+      "fullId": "tr-12",
+      "macroId": "4",
+      "name": "Everyday Ritual",
+      "desc": "Energia que marca o dia, rituais que estruturam rotina e criam momentos de plenitude.",
+      "activates": "Pertencimento e ritual",
+      "trends": [
+        "Daily rituals",
+        "Routine energy",
+        "Meaningful moments"
+      ],
+      "claims": [
+        "Daily ritual",
+        "Routine essential",
+        "Moment marker"
+      ],
+      "moodboard": [],
+      "segment": "territory",
+      "segmentGroup": "territories"
+    },
+    {
+      "id": "13",
+      "fullId": "tr-13",
+      "macroId": "4",
+      "name": "Special Ritual",
+      "desc": "Energia que marca momentos especiais, celebrações e instantes que ficam na memória.",
+      "activates": "Celebração e memória",
+      "trends": [
+        "Special occasions",
+        "Premium moments",
+        "Memory creation"
+      ],
+      "claims": [
+        "Special moment",
+        "Premium celebration",
+        "Memorable energy"
+      ],
+      "moodboard": [],
+      "segment": "territory",
+      "segmentGroup": "territories"
+    },
+    {
+      "id": "14",
+      "fullId": "tr-14",
+      "macroId": "4",
+      "name": "Mood Energy",
+      "desc": "Energia que afeta e transforma o estado emocional, criando bem-estar e leveza.",
+      "activates": "Transformação emocional",
+      "trends": [
+        "Mood elevation",
+        "Emotional wellness",
+        "Vibe transformation"
+      ],
+      "claims": [
+        "Mood boost",
+        "Emotional wellness",
+        "Vibe energy"
+      ],
+      "moodboard": [],
+      "segment": "territory",
+      "segmentGroup": "territories"
+    }
+  ],
+  "tiers": [
+    {
+      "id": "0",
+      "name": "Premium",
+      "segment": "tier",
+      "segmentGroup": "tiers"
+    },
+    {
+      "id": "1",
+      "name": "Core",
+      "segment": "tier",
+      "segmentGroup": "tiers"
+    },
+    {
+      "id": "2",
+      "name": "Value",
+      "segment": "tier",
+      "segmentGroup": "tiers"
+    }
+  ],
+  "brands": [
+    {
+      "fullId": "br-redbull",
+      "id": "redbull",
+      "territoryId": "1",
+      "tierId": "0",
+      "territoryTierId": "1-0",
+      "name": "Red Bull",
+      "type": "Energy",
+      "desc": "The iconic energy drink that gives you wings. Peak power in every can for maximum performance.",
+      "role": "Category leader — dominates peak power with unmatched global presence.",
+      "bci": "Performance seekers who want extreme energy and maximum acceleration.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/redbull.png",
+        "format": "png"
+      },
+      "explanationMacro": "Red Bull defines Peak Power with extreme energy and performance.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-monster",
+      "id": "monster",
+      "territoryId": "1",
+      "tierId": "2",
+      "territoryTierId": "1-2",
+      "name": "Monster Energy",
+      "type": "Energy",
+      "desc": "Raw, aggressive energy for those who demand maximum power and extreme performance.",
+      "role": "Premium aggressive alternative — fights for extreme energy consumers.",
+      "bci": "Action sports enthusiasts and extreme seekers who demand raw power.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/monster.webp",
+        "format": "webp"
+      },
+      "explanationMacro": "Monster Energy captures Peak Power through aggressive, extreme positioning.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-c4",
+      "id": "c4",
+      "territoryId": "2",
+      "tierId": "2",
+      "territoryTierId": "2-2",
+      "name": "C4",
+      "type": "Pre-Workout",
+      "desc": "Extreme pre-workout designed to push beyond human limits with explosive energy.",
+      "role": "Value pre-workout leader — delivers hyper stimulation at accessible price.",
+      "bci": "Gym enthusiasts who want extreme focus and explosive performance.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/c4.jpg",
+        "format": "jpg"
+      },
+      "explanationMacro": "C4 drives Hyper Stimulation through extreme pre-workout formulas.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-totalwar",
+      "id": "totalwar",
+      "territoryId": "2",
+      "tierId": "2",
+      "territoryTierId": "2-2",
+      "name": "Total War",
+      "type": "Pre-Workout",
+      "desc": "Aggressive pre-workout that declares total war on your limits and boundaries.",
+      "role": "Extreme supplement specialist — hardcore positioning in hyper stimulation.",
+      "bci": "Serious athletes and gym warriors who refuse to accept physical limits.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/totalwar.png",
+        "format": "png"
+      },
+      "explanationMacro": "Total War embodies Hyper Stimulation with transgressive, boundary-pushing energy.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-supercoffee",
+      "id": "supercoffee",
+      "territoryId": "3",
+      "tierId": "1",
+      "territoryTierId": "3-1",
+      "name": "Super Coffee",
+      "type": "Coffee",
+      "desc": "Smart coffee formula blended with functional ingredients for laser-focused clarity.",
+      "role": "Smart supplement specialist — bridges coffee and cognitive enhancement.",
+      "bci": "Professionals and students seeking mental clarity and sustained focus.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/supercoffee.png",
+        "format": "png"
+      },
+      "explanationMacro": "Super Coffee delivers Smart Energy through functional coffee innovation.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-spacegoods",
+      "id": "spacegoods",
+      "territoryId": "3",
+      "tierId": "0",
+      "territoryTierId": "3-0",
+      "name": "Spacegoods",
+      "type": "Functional Beverage",
+      "desc": "Premium functional beverages engineered for peak mental performance and clarity.",
+      "role": "Premium cognitive specialist — elevates smart energy to luxury status.",
+      "bci": "High-performers seeking premium smart energy and enhanced mental clarity.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/spacegoods.png",
+        "format": "png"
+      },
+      "explanationMacro": "Spacegoods defines Smart Energy as premium, scientifically-optimized.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-magicmind",
+      "id": "magicmind",
+      "territoryId": "4",
+      "tierId": "0",
+      "territoryTierId": "4-0",
+      "name": "Magic Mind",
+      "type": "Cognitive Shot",
+      "desc": "Hyper-focused energy shot that eliminates distractions and activates absolute concentration.",
+      "role": "Premium hyper-focus specialist — ultra-premium positioning for peak concentration.",
+      "bci": "Elite performers seeking absolute focus and mental precision.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/magicmind.png",
+        "format": "png"
+      },
+      "explanationMacro": "Magic Mind represents Hyper Focus as premium, immersive concentration.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-clubmate",
+      "id": "clubmate",
+      "territoryId": "5",
+      "tierId": "2",
+      "territoryTierId": "5-2",
+      "name": "Club-Mate",
+      "type": "Mate Drink",
+      "desc": "Natural mate energy drink with clean, natural ingredients and authentic green leaf sourcing.",
+      "role": "Clean energy core player — accessible natural energy for health-conscious drinkers.",
+      "bci": "Health-conscious consumers seeking natural, clean energy alternatives.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/clubmate.png",
+        "format": "png"
+      },
+      "explanationMacro": "Club-Mate drives Clean Energy through natural sourcing and authenticity.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-guayaki",
+      "id": "guayaki",
+      "territoryId": "5",
+      "tierId": "1",
+      "territoryTierId": "5-1",
+      "name": "Guayaki Yerba Mate",
+      "type": "Yerba Mate",
+      "desc": "Organic, fair-trade yerba mate delivering clean energy with authentic South American roots.",
+      "role": "Organic clean energy specialist — connects sustainability with pure energy.",
+      "bci": "Eco-conscious and health-focused consumers who value organic sourcing.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/guayaki.webp",
+        "format": "webp"
+      },
+      "explanationMacro": "Guayaki anchors Clean Energy in organic, sustainable practices.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-chacha",
+      "id": "chacha",
+      "territoryId": "5",
+      "tierId": "1",
+      "territoryTierId": "5-1",
+      "name": "Cha Cha",
+      "type": "Matcha",
+      "desc": "Premium matcha and tea blends delivering clean, sustained energy through nature.",
+      "role": "Natural tea energy specialist — brings ancient wellness to modern energy.",
+      "bci": "Wellness seekers preferring natural tea-based energy solutions.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/chacha.jpeg",
+        "format": "jpeg"
+      },
+      "explanationMacro": "Cha Cha represents Clean Energy through traditional matcha wellness.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-sound",
+      "id": "sound",
+      "territoryId": "6",
+      "tierId": "0",
+      "territoryTierId": "6-0",
+      "name": "Sound",
+      "type": "Adaptogenic Drink",
+      "desc": "Premium adaptogenic sparkling water for calibrated, microdosed wellness moments.",
+      "role": "Premium microdose specialist — redefines energy through precise adaptation.",
+      "bci": "Premium wellness seekers wanting precise, controlled energy experiences.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/sound.svg",
+        "format": "svg"
+      },
+      "explanationMacro": "Sound pioneers Microdose Energy with premium adaptogenic precision.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-runa",
+      "id": "runa",
+      "territoryId": "6",
+      "tierId": "1",
+      "territoryTierId": "6-1",
+      "name": "RUNA",
+      "type": "Guaná Energy",
+      "desc": "Clean guaná energy drink with microdosed, controlled effects for sustained vitality.",
+      "role": "Core microdose player — authentic Amazon energy in measured doses.",
+      "bci": "Natural energy seekers wanting sustained, controlled performance.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/runa.png",
+        "format": "png"
+      },
+      "explanationMacro": "RUNA delivers Microdose Energy through authentic guaná tradition.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-foursigmatic",
+      "id": "foursigmatic",
+      "territoryId": "7",
+      "tierId": "0",
+      "territoryTierId": "7-0",
+      "name": "Four Sigmatic",
+      "type": "Mushroom Coffee",
+      "desc": "Premium mushroom coffee adapting to body and mind needs for intelligent energy.",
+      "role": "Premium adaptive specialist — mushroom coffee that thinks with your body.",
+      "bci": "Biohackers and wellness seekers wanting adaptive, intelligent energy.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/foursigmatic.png",
+        "format": "png"
+      },
+      "explanationMacro": "Four Sigmatic leads Adaptive Energy through mushroom science.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-ryze",
+      "id": "ryze",
+      "territoryId": "7",
+      "tierId": "0",
+      "territoryTierId": "7-0",
+      "name": "RYZE",
+      "type": "Adaptogenic Coffee",
+      "desc": "Adaptive coffee formula designed to work with your body's natural rhythms.",
+      "role": "Premium adaptive innovator — coffee that adapts to you.",
+      "bci": "Performance seekers wanting coffee that works with their biology.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/ryze.avif",
+        "format": "avif"
+      },
+      "explanationMacro": "RYZE defines Adaptive Energy as intelligent, body-responsive coffee.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-ketoneiq",
+      "id": "ketoneiq",
+      "territoryId": "8",
+      "tierId": "0",
+      "territoryTierId": "8-0",
+      "name": "KETONE-IQ",
+      "type": "Biohacked Fuel",
+      "desc": "Ultra-premium biohacked energy drink using advanced ketone technology for peak optimization.",
+      "role": "Biohack pioneer — next-generation energy science at premium tier.",
+      "bci": "Biohacking enthusiasts and elite performers seeking cutting-edge optimization.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/ketoneiq.png",
+        "format": "png"
+      },
+      "explanationMacro": "KETONE-IQ pioneers Biohacked Energy through advanced performance science.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-starbucks",
+      "id": "starbucks",
+      "territoryId": "9",
+      "tierId": "1",
+      "territoryTierId": "9-1",
+      "name": "Starbucks",
+      "type": "Coffee",
+      "desc": "The iconic coffee experience — indulgent moments in every cup, a ritual of pleasure.",
+      "role": "Indulgent coffee leader — transforms coffee into a global ritual of indulgence.",
+      "bci": "Mainstream seekers who view coffee as a moment of daily indulgence.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/starbucks.png",
+        "format": "png"
+      },
+      "explanationMacro": "Starbucks anchors Indulgent Energy as global coffee ritual.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-nescafedg",
+      "id": "nescafedg",
+      "territoryId": "9",
+      "tierId": "1",
+      "territoryTierId": "9-1",
+      "name": "Nescafé Dolce Gusto",
+      "type": "Coffee System",
+      "desc": "Premium capsule coffee system for luxurious, indulgent home coffee experiences.",
+      "role": "Premium convenience specialist — indulgence made accessible and easy.",
+      "bci": "Home coffee enthusiasts seeking premium indulgence without complexity.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/nescafedg.png",
+        "format": "png"
+      },
+      "explanationMacro": "Nescafé Dolce Gusto delivers Indulgent Energy through premium convenience.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-nespresso",
+      "id": "nespresso",
+      "territoryId": "10",
+      "tierId": "0",
+      "territoryTierId": "10-0",
+      "name": "Nespresso",
+      "type": "Premium Coffee",
+      "desc": "Ultra-premium espresso system creating sophisticated, social coffee moments.",
+      "role": "Luxury coffee specialist — transforms coffee into social lifestyle.",
+      "bci": "Affluent coffee lovers seeking premium social coffee experiences.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/nespresso.png",
+        "format": "png"
+      },
+      "explanationMacro": "Nespresso leads Social Energy through premium coffee lifestyle.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-lacolombe",
+      "id": "lacolombe",
+      "territoryId": "10",
+      "tierId": "0",
+      "territoryTierId": "10-0",
+      "name": "La Colombe",
+      "type": "Specialty Coffee",
+      "desc": "Artisan specialty coffee connecting people through authentic, social coffee experiences.",
+      "role": "Third-wave coffee specialist — community-focused social energy.",
+      "bci": "Coffee connoisseurs seeking artisanal, community-driven coffee moments.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/lacolombe.png",
+        "format": "png"
+      },
+      "explanationMacro": "La Colombe anchors Social Energy through artisan coffee community.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-nescafe",
+      "id": "nescafe",
+      "territoryId": "11",
+      "tierId": "2",
+      "territoryTierId": "11-2",
+      "name": "Nescafé",
+      "type": "Instant Coffee",
+      "desc": "Quick, convenient coffee for busy lives — instant access to energy without friction.",
+      "role": "Convenience leader — instant energy for on-the-go lifestyles.",
+      "bci": "Busy consumers who want quick, easy energy access.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/nescafe.png",
+        "format": "png"
+      },
+      "explanationMacro": "Nescafé drives Convenience Energy through instant, frictionless access.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-bluebottle",
+      "id": "bluebottle",
+      "territoryId": "12",
+      "tierId": "0",
+      "territoryTierId": "12-0",
+      "name": "Blue Bottle Coffee",
+      "type": "Specialty Coffee",
+      "desc": "Premium daily coffee ritual — elevated everyday moments through exceptional sourcing.",
+      "role": "Premium daily ritual specialist — transforms routine into premium ritual.",
+      "bci": "Daily coffee seekers wanting elevated, special everyday moments.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/bluebottle.svg",
+        "format": "svg"
+      },
+      "explanationMacro": "Blue Bottle Coffee defines Everyday Ritual through premium daily excellence.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-recess",
+      "id": "recess",
+      "territoryId": "14",
+      "tierId": "0",
+      "territoryTierId": "14-0",
+      "name": "Recess",
+      "type": "Adaptogenic Beverage",
+      "desc": "Premium adaptogenic sparkling water for mood elevation and emotional transformation.",
+      "role": "Mood transformation specialist — elevates emotional wellness.",
+      "bci": "Wellness seekers wanting emotional uplift and mood transformation.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/recess.png",
+        "format": "png"
+      },
+      "explanationMacro": "Recess pioneers Mood Energy through adaptogenic emotional wellness.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    },
+    {
+      "fullId": "br-kineuph",
+      "id": "kineuph",
+      "territoryId": "14",
+      "tierId": "0",
+      "territoryTierId": "14-0",
+      "name": "Kin Euphorics",
+      "type": "Mood Drink",
+      "desc": "Non-alcoholic euphoric drinks designed for emotional connection and mood elevation.",
+      "role": "Mood wellness innovator — emotional transformation without alcohol.",
+      "bci": "Modern seekers wanting emotional elevation and mood enhancement.",
+      "img": {
+        "valid": true,
+        "src": "/assets/brands/kineuph.png",
+        "format": "png"
+      },
+      "explanationMacro": "Kin Euphorics drives Mood Energy through emotional wellness innovation.",
+      "segment": "brand",
+      "segmentGroup": "brands"
+    }
+  ],
+  "products": [
+    {
+      "fullId": "pr-energy.redbull-250ml",
+      "id": "energy.redbull-250ml",
+      "territoryId": "1",
+      "tierId": "1",
+      "territoryTierId": "1-1",
+      "brandId": "redbull",
+      "name": "Red Bull Energy Drink 250ml",
+      "format": "Energy Drink",
+      "brandArchitecture": "Core Range",
+      "isCore": true,
+      "desc": "Classic Red Bull in iconic 250ml can — pure peak power in perfect format.",
+      "claims": [
+        "Peak energy boost",
+        "Maximum performance",
+        "Gives you wings"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/energy-drink.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-energy.redbull-sugarfree",
+      "id": "energy.redbull-sugarfree",
+      "territoryId": "1",
+      "tierId": "1",
+      "territoryTierId": "1-1",
+      "brandId": "redbull",
+      "name": "Red Bull Sugar Free",
+      "format": "Energy Drink",
+      "brandArchitecture": "Core Range",
+      "isCore": true,
+      "desc": "Red Bull without sugar — peak power without the guilt.",
+      "claims": [
+        "Peak energy boost",
+        "Zero sugar",
+        "Maximum performance"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/energy-drink.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-energy.monster-original",
+      "id": "energy.monster-original",
+      "territoryId": "1",
+      "tierId": "2",
+      "territoryTierId": "1-2",
+      "brandId": "monster",
+      "name": "Monster Energy Original",
+      "format": "Energy Drink",
+      "brandArchitecture": "Core Range",
+      "isCore": true,
+      "desc": "Raw, aggressive energy for extreme performance and maximum power.",
+      "claims": [
+        "Extreme energy",
+        "Raw power",
+        "Aggressive boost"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/energy-drink.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-preworkout.c4-original",
+      "id": "preworkout.c4-original",
+      "territoryId": "2",
+      "tierId": "2",
+      "territoryTierId": "2-2",
+      "brandId": "c4",
+      "name": "C4 Original Pre-Workout",
+      "format": "Pre-Workout Powder",
+      "brandArchitecture": "Core Range",
+      "isCore": true,
+      "desc": "Extreme pre-workout powder designed to push past limits with explosive energy.",
+      "claims": [
+        "Hyper stimulation",
+        "Explosive focus",
+        "Beyond limits"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/powder.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-preworkout.totalwar-extreme",
+      "id": "preworkout.totalwar-extreme",
+      "territoryId": "2",
+      "tierId": "2",
+      "territoryTierId": "2-2",
+      "brandId": "totalwar",
+      "name": "Total War Pre-Workout",
+      "format": "Pre-Workout Powder",
+      "brandArchitecture": "Core Range",
+      "isCore": true,
+      "desc": "Declares total war on your limits with extreme stimulation and boundary-breaking energy.",
+      "claims": [
+        "Hyper stimulation",
+        "Extreme focus",
+        "No limits"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/powder.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-coffee.supercoffee-pure",
+      "id": "coffee.supercoffee-pure",
+      "territoryId": "3",
+      "tierId": "1",
+      "territoryTierId": "3-1",
+      "brandId": "supercoffee",
+      "name": "Super Coffee Espresso Puro",
+      "format": "Coffee Blend",
+      "brandArchitecture": "Core Range",
+      "isCore": true,
+      "desc": "Smart coffee formula with functional ingredients for laser-focused clarity.",
+      "claims": [
+        "Smart focus",
+        "Mental clarity",
+        "Cognitive boost"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/coffee.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-functional.spacegoods-focus",
+      "id": "functional.spacegoods-focus",
+      "territoryId": "3",
+      "tierId": "0",
+      "territoryTierId": "3-0",
+      "brandId": "spacegoods",
+      "name": "Spacegoods Smart Focus Blend",
+      "format": "Functional Beverage",
+      "brandArchitecture": "Premium Line",
+      "isCore": false,
+      "desc": "Premium functional beverage engineered for peak mental performance.",
+      "claims": [
+        "Smart energy",
+        "Peak performance",
+        "Mental clarity"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/functional-drink.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-shot.magicmind-tropical",
+      "id": "shot.magicmind-tropical",
+      "territoryId": "4",
+      "tierId": "0",
+      "territoryTierId": "4-0",
+      "brandId": "magicmind",
+      "name": "Magic Mind Tropical Focus Shot",
+      "format": "Cognitive Shot",
+      "brandArchitecture": "Premium Line",
+      "isCore": false,
+      "desc": "Premium hyper-focused energy shot eliminating distractions and activating absolute concentration.",
+      "claims": [
+        "Hyper focus",
+        "Zero distractions",
+        "Peak concentration"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/shot.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-mate.clubmate-original",
+      "id": "mate.clubmate-original",
+      "territoryId": "5",
+      "tierId": "2",
+      "territoryTierId": "5-2",
+      "brandId": "clubmate",
+      "name": "Club-Mate Original",
+      "format": "Mate Drink",
+      "brandArchitecture": "Core Range",
+      "isCore": true,
+      "desc": "Natural mate energy drink with clean green leaf sourcing.",
+      "claims": [
+        "100% natural",
+        "Clean energy",
+        "Natural source"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/mate.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-mate.guayaki-original",
+      "id": "mate.guayaki-original",
+      "territoryId": "5",
+      "tierId": "1",
+      "territoryTierId": "5-1",
+      "brandId": "guayaki",
+      "name": "Guayaki Yerba Mate Original",
+      "format": "Yerba Mate",
+      "brandArchitecture": "Core Range",
+      "isCore": true,
+      "desc": "Organic, fair-trade yerba mate with authentic South American roots.",
+      "claims": [
+        "Organic certified",
+        "Fair trade",
+        "Clean energy"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/mate.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-matcha.chacha-latte",
+      "id": "matcha.chacha-latte",
+      "territoryId": "5",
+      "tierId": "1",
+      "territoryTierId": "5-1",
+      "brandId": "chacha",
+      "name": "Cha Cha Matcha Latte",
+      "format": "Matcha",
+      "brandArchitecture": "Core Range",
+      "isCore": true,
+      "desc": "Premium matcha blend delivering clean, sustained energy through nature.",
+      "claims": [
+        "Clean energy",
+        "Natural ingredients",
+        "Sustained boost"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/matcha.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-adapt.sound-original",
+      "id": "adapt.sound-original",
+      "territoryId": "6",
+      "tierId": "0",
+      "territoryTierId": "6-0",
+      "brandId": "sound",
+      "name": "Sound Adaptogenic Sparkling Water",
+      "format": "Adaptogenic Drink",
+      "brandArchitecture": "Premium Line",
+      "isCore": true,
+      "desc": "Premium adaptogenic sparkling water for calibrated, microdosed wellness.",
+      "claims": [
+        "Microdosed",
+        "Adaptogenic",
+        "Controlled energy"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/sparkling.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-guana.runa-original",
+      "id": "guana.runa-original",
+      "territoryId": "6",
+      "tierId": "1",
+      "territoryTierId": "6-1",
+      "brandId": "runa",
+      "name": "RUNA Clean Energy Guaná",
+      "format": "Guaná Energy",
+      "brandArchitecture": "Core Range",
+      "isCore": true,
+      "desc": "Clean guaná energy with microdosed, controlled effects for sustained vitality.",
+      "claims": [
+        "Microdosed",
+        "Natural source",
+        "Sustained energy"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/energy-drink.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-mushroom.foursigmatic-cordyceps",
+      "id": "mushroom.foursigmatic-cordyceps",
+      "territoryId": "7",
+      "tierId": "0",
+      "territoryTierId": "7-0",
+      "brandId": "foursigmatic",
+      "name": "Four Sigmatic Cordyceps Coffee",
+      "format": "Mushroom Coffee",
+      "brandArchitecture": "Premium Line",
+      "isCore": true,
+      "desc": "Premium mushroom coffee adapting to body and mind needs.",
+      "claims": [
+        "Adaptive formula",
+        "Mushroom science",
+        "Smart energy"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/coffee.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-adapt.ryze-original",
+      "id": "adapt.ryze-original",
+      "territoryId": "7",
+      "tierId": "0",
+      "territoryTierId": "7-0",
+      "brandId": "ryze",
+      "name": "RYZE Superfoods Coffee",
+      "format": "Adaptogenic Coffee",
+      "brandArchitecture": "Premium Line",
+      "isCore": true,
+      "desc": "Adaptive coffee formula designed to work with your body's natural rhythms.",
+      "claims": [
+        "Adaptive formula",
+        "Body responsive",
+        "Smart coffee"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/coffee.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-biohack.ketoneiq-original",
+      "id": "biohack.ketoneiq-original",
+      "territoryId": "8",
+      "tierId": "0",
+      "territoryTierId": "8-0",
+      "brandId": "ketoneiq",
+      "name": "KETONE-IQ Biohacked Fuel",
+      "format": "Biohacked Fuel",
+      "brandArchitecture": "Premium Line",
+      "isCore": true,
+      "desc": "Ultra-premium biohacked energy using advanced ketone technology.",
+      "claims": [
+        "Biohacked formula",
+        "Science optimized",
+        "Next generation"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/functional-drink.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-coffee.starbucks-pike",
+      "id": "coffee.starbucks-pike",
+      "territoryId": "9",
+      "tierId": "1",
+      "territoryTierId": "9-1",
+      "brandId": "starbucks",
+      "name": "Starbucks Pike Place Roast",
+      "format": "Coffee Beans",
+      "brandArchitecture": "Core Range",
+      "isCore": true,
+      "desc": "Iconic Starbucks coffee — indulgent moments in every cup.",
+      "claims": [
+        "Indulgent experience",
+        "Premium taste",
+        "Daily ritual"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/coffee-beans.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-capsule.nescafedg-espresso",
+      "id": "capsule.nescafedg-espresso",
+      "territoryId": "9",
+      "tierId": "1",
+      "territoryTierId": "9-1",
+      "brandId": "nescafedg",
+      "name": "Nescafé Dolce Gusto Espresso",
+      "format": "Coffee Capsule",
+      "brandArchitecture": "Core Range",
+      "isCore": true,
+      "desc": "Premium capsule coffee for luxurious, indulgent home moments.",
+      "claims": [
+        "Indulgent experience",
+        "Luxury moment",
+        "Easy premium"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/coffee-capsule.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-premium.nespresso-ristretto",
+      "id": "premium.nespresso-ristretto",
+      "territoryId": "10",
+      "tierId": "0",
+      "territoryTierId": "10-0",
+      "brandId": "nespresso",
+      "name": "Nespresso Ristretto Intenso",
+      "format": "Nespresso Capsule",
+      "brandArchitecture": "Premium Line",
+      "isCore": false,
+      "desc": "Ultra-premium espresso for sophisticated social coffee moments.",
+      "claims": [
+        "Social moment",
+        "Premium luxury",
+        "Connection energy"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/coffee-capsule.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-specialty.lacolombe-corsica",
+      "id": "specialty.lacolombe-corsica",
+      "territoryId": "10",
+      "tierId": "0",
+      "territoryTierId": "10-0",
+      "brandId": "lacolombe",
+      "name": "La Colombe Corsica Blend",
+      "format": "Specialty Coffee",
+      "brandArchitecture": "Premium Line",
+      "isCore": false,
+      "desc": "Artisan specialty coffee connecting people through authentic social experiences.",
+      "claims": [
+        "Social moment",
+        "Artisan quality",
+        "Community energy"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/coffee-beans.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-instant.nescafe-classic",
+      "id": "instant.nescafe-classic",
+      "territoryId": "11",
+      "tierId": "2",
+      "territoryTierId": "11-2",
+      "brandId": "nescafe",
+      "name": "Nescafé Classic Instant Coffee",
+      "format": "Instant Coffee",
+      "brandArchitecture": "Core Range",
+      "isCore": true,
+      "desc": "Quick, convenient coffee — instant access to energy without friction.",
+      "claims": [
+        "Quick energy",
+        "Easy access",
+        "Instant refresh"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/instant-coffee.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-specialty.bluebottle-singleorigin",
+      "id": "specialty.bluebottle-singleorigin",
+      "territoryId": "12",
+      "tierId": "0",
+      "territoryTierId": "12-0",
+      "brandId": "bluebottle",
+      "name": "Blue Bottle Single Origin",
+      "format": "Specialty Coffee",
+      "brandArchitecture": "Premium Line",
+      "isCore": true,
+      "desc": "Premium daily coffee ritual — elevated everyday moments through exceptional sourcing.",
+      "claims": [
+        "Daily ritual",
+        "Premium quality",
+        "Moment marker"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/coffee-beans.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-mood.recess-sparkling",
+      "id": "mood.recess-sparkling",
+      "territoryId": "14",
+      "tierId": "0",
+      "territoryTierId": "14-0",
+      "brandId": "recess",
+      "name": "Recess Sparkling Water + Adaptogens",
+      "format": "Mood Drink",
+      "brandArchitecture": "Premium Line",
+      "isCore": true,
+      "desc": "Premium adaptogenic sparkling water for mood elevation and emotional transformation.",
+      "claims": [
+        "Mood boost",
+        "Emotional wellness",
+        "Vibe energy"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/sparkling.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    },
+    {
+      "fullId": "pr-euphoric.kineuph-he",
+      "id": "euphoric.kineuph-he",
+      "territoryId": "14",
+      "tierId": "0",
+      "territoryTierId": "14-0",
+      "brandId": "kineuph",
+      "name": "Kin Euphorics He Drinks",
+      "format": "Mood Drink",
+      "brandArchitecture": "Premium Line",
+      "isCore": true,
+      "desc": "Non-alcoholic euphoric drink designed for emotional connection and elevation.",
+      "claims": [
+        "Mood boost",
+        "Emotional wellness",
+        "Euphoric energy"
+      ],
+      "img": {
+        "valid": true,
+        "src": "/assets/products/sparkling.svg",
+        "format": "svg"
+      },
+      "segment": "product",
+      "segmentGroup": "products"
+    }
+  ],
+  "inputProducts": [],
+  "productTypes": [
+    "Energy Drink",
+    "Pre-Workout Powder",
+    "Coffee Blend",
+    "Functional Beverage",
+    "Cognitive Shot",
+    "Mate Drink",
+    "Yerba Mate",
+    "Matcha",
+    "Adaptogenic Drink",
+    "Guaná Energy",
+    "Mushroom Coffee",
+    "Adaptogenic Coffee",
+    "Biohacked Fuel",
+    "Coffee Beans",
+    "Coffee Capsule",
+    "Nespresso Capsule",
+    "Specialty Coffee",
+    "Instant Coffee",
+    "Mood Drink"
+  ],
+  "brandArchitectures": [
+    "Core Range",
+    "Premium Line",
+    "Value Line",
+    "Exclusive Edition"
+  ],
+  "productClaims": [
+    {
+      "macroId": "1",
+      "id": "0",
+      "name": "Peak energy boost"
+    },
+    {
+      "macroId": "1",
+      "id": "1",
+      "name": "Maximum performance"
+    },
+    {
+      "macroId": "1",
+      "id": "2",
+      "name": "Extreme energy"
+    },
+    {
+      "macroId": "1",
+      "id": "3",
+      "name": "Raw power"
+    },
+    {
+      "macroId": "1",
+      "id": "4",
+      "name": "Aggressive boost"
+    },
+    {
+      "macroId": "2",
+      "id": "5",
+      "name": "Smart focus"
+    },
+    {
+      "macroId": "2",
+      "id": "6",
+      "name": "Mental clarity"
+    },
+    {
+      "macroId": "2",
+      "id": "7",
+      "name": "Hyper focus"
+    },
+    {
+      "macroId": "2",
+      "id": "8",
+      "name": "Peak concentration"
+    },
+    {
+      "macroId": "2",
+      "id": "9",
+      "name": "Cognitive boost"
+    },
+    {
+      "macroId": "3",
+      "id": "10",
+      "name": "100% natural"
+    },
+    {
+      "macroId": "3",
+      "id": "11",
+      "name": "Clean energy"
+    },
+    {
+      "macroId": "3",
+      "id": "12",
+      "name": "Microdosed"
+    },
+    {
+      "macroId": "3",
+      "id": "13",
+      "name": "Adaptive formula"
+    },
+    {
+      "macroId": "3",
+      "id": "14",
+      "name": "Biohacked formula"
+    },
+    {
+      "macroId": "4",
+      "id": "15",
+      "name": "Indulgent experience"
+    },
+    {
+      "macroId": "4",
+      "id": "16",
+      "name": "Social moment"
+    },
+    {
+      "macroId": "4",
+      "id": "17",
+      "name": "Quick energy"
+    },
+    {
+      "macroId": "4",
+      "id": "18",
+      "name": "Daily ritual"
+    },
+    {
+      "macroId": "4",
+      "id": "19",
+      "name": "Mood boost"
+    },
+    {
+      "macroId": "4",
+      "id": "20",
+      "name": "Emotional wellness"
+    }
+  ]
+}
